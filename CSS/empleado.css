@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    margin: auto;
+    background-color: blueviolet;
+    padding: 55px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    background-color: turquoise;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 1s;
+    font-weight: bold;
+}
+
+a:hover{
+    background-color: blue;
+    color: white;
+}
+
+
+body{
+    background-color:  violet;
+}
+table{
+    width:80%; /*ancho de la tabla px, pixeles %*/ 
+    margin: 20px auto; /*centrado*/
+    border-collapse: collapse; /*fusionar los bordes de la tabla*/
+    box-shadow: 0px 4px 8px rgba(0, 0, 0,0.2);
+    border-radius: 10px;
+}
+
+tr , th{
+    padding: 12px;/*extender*/
+    text-align: center;
+}
+th{
+    background-color: midnightblue;
+    color: white;
+    font-size: 18px;
+}
+tr{
+    background-color: skyblue;
+}
+.echo{
+    color: blue;
+}
+
+.mod{
+    background-color: transparent;
+}
+
+h1{
+    padding: 12px;/*extender*/
+    text-align: center;
+    background-color: midnightblue;
+    color: white;
+    font-size: 18px;
+}
